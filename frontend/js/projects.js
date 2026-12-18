@@ -15,6 +15,7 @@
   var LIVE_URLS = {
     Cinebook: "https://cinebook-o4t3.onrender.com",
     "Manga-festival-Web": "https://sarajesko.github.io/Manga-festival-Web/examen.html",
+    "agente-see": "https://etica-datos-see.onrender.com/",
   };
 
   var ASSET_BASE = "../assets/projects/";
@@ -70,15 +71,16 @@
       shot: "social-swagger.png",
       schema: schemaSocial,
     },
-    "task-manager-api": {
-      blurb: "API REST de tareas con CRUD, endpoints de IA y tests pytest.",
+    "agente-see": {
+      blurb:
+        "App web que genera el borrador trimestral de la newsletter del grupo de Ética y Datos de la SEE.",
       proves: [
-        "CRUD REST con FastAPI",
-        "Endpoints de IA (Azure OpenAI)",
-        "Tests automatizados con pytest",
+        "Encargo real: Sociedad Española de Epidemiología",
+        "PubMed + instituciones de confianza",
+        "Demo pública, PDF y tests pytest",
       ],
-      shot: "task-swagger.png",
-      schema: schemaTasks,
+      shot: "agente-see.png",
+      schema: schemaSee,
     },
   };
 
@@ -196,25 +198,22 @@
     );
   }
 
-  function schemaTasks() {
+  function schemaSee() {
     return (
-      '<div class="proyecto-schema proyecto-schema--tasks" aria-hidden="true">' +
+      '<div class="proyecto-schema proyecto-schema--see" aria-hidden="true">' +
       '<div class="ps-nav">' +
-      label("Nav · tasks API") +
-      "<span></span>" +
+      label("Nav · borrador SEE") +
+      "<span></span><span class=\"ps-cta\"></span>" +
       "</div>" +
-      '<div class="ps-cols">' +
-      '<div class="ps-col">' +
-      label("Backlog") +
-      "<b></b><i></i><i></i>" +
+      '<div class="ps-body ps-body--split">' +
+      '<div class="ps-docs">' +
+      label("PubMed · ética") +
+      "<i></i><i></i><i></i>" +
       "</div>" +
-      '<div class="ps-col">' +
-      label("En curso") +
-      "<b></b><i></i><i></i><i></i>" +
-      "</div>" +
-      '<div class="ps-col">' +
-      label("Hecho") +
-      "<b></b><i></i>" +
+      '<div class="ps-chat">' +
+      label("Instituciones · PDF") +
+      "<em></em><em></em>" +
+      '<div class="ps-input"><b></b></div>' +
       "</div></div></div>"
     );
   }

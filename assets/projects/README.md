@@ -13,4 +13,5 @@ Usadas en el diálogo de la escena Proyectos.
 | `rag-swagger.png` | rag-agent-azure | Evidencia Swagger del repo |
 | `rag-swagger-ask.png` / `rag-health.png` | rag-agent-azure (alt) | idem |
 | `social-swagger.png` | social-content-generator-api | Mock estilo Swagger (API sin UI) |
-| `task-swagger.png` | task-manager-api | Mock estilo Swagger (API sin UI) |
+| `agente-see.png` | agente-see | Captura de la demo (ética-datos-see) |
+| `task-swagger.png` | task-manager-api (retirado) | Mock estilo Swagger (API sin UI) |

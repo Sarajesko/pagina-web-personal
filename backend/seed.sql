@@ -8,9 +8,19 @@ VALUES
     'Catálogo de libros de cine: inventario, ISBN, wishlist y estadísticas. Demo: https://cinebook-o4t3.onrender.com',
     'Angular,NestJS,TypeScript',
     'https://github.com/Sarajesko/Cinebook',
-    '',
+    '../assets/projects/cinebook-catalogo.jpg',
     1,
     1,
+    1
+),
+(
+    'agente-see',
+    'App web que genera el borrador trimestral de la newsletter del grupo de Ética y Datos de la SEE. Demo: https://etica-datos-see.onrender.com/',
+    'Python,FastAPI,SQLite',
+    'https://github.com/Sarajesko/agente-see',
+    '../assets/projects/agente-see.png',
+    1,
+    2,
     1
 ),
 (
@@ -18,9 +28,9 @@ VALUES
     'API FastAPI con agente RAG, Azure SQL, Docker y despliegue en Azure Container Apps con CI/CD.',
     'Python,FastAPI,Azure,Docker',
     'https://github.com/Sarajesko/rag-agent-azure',
-    '',
+    '../assets/projects/rag-swagger.png',
     1,
-    2,
+    3,
     1
 ),
 (
@@ -28,9 +38,9 @@ VALUES
     'Mini sitio del Festival Manga Core 2026: HTML, CSS y JavaScript con reserva de bono validada.',
     'HTML,CSS,JavaScript',
     'https://github.com/Sarajesko/Manga-festival-Web',
-    '',
+    '../assets/projects/manga-reserva.png',
     0,
-    3,
+    4,
     1
 ),
 (
@@ -38,9 +48,9 @@ VALUES
     'Cinemateca de la Ola Negra Yugoslava: catálogo editorial, Next.js + Fastify + PostgreSQL.',
     'TypeScript,Next.js,Fastify',
     'https://github.com/Sarajesko/cinemateca-yugoslav-black-wave',
-    '',
+    '../assets/projects/cinemateca-catalogo.png',
     0,
-    4,
+    5,
     1
 ),
 (
@@ -48,17 +58,7 @@ VALUES
     'API FastAPI para posts con MySQL y generación de contenido con Azure OpenAI.',
     'Python,FastAPI,Azure,MySQL',
     'https://github.com/Sarajesko/social-content-generator-api',
-    '',
-    0,
-    5,
-    1
-),
-(
-    'task-manager-api',
-    'API REST de tareas con FastAPI, CRUD, endpoints de IA con Azure OpenAI y tests con pytest.',
-    'Python,FastAPI,Azure,pytest',
-    'https://github.com/Sarajesko/task-manager-api',
-    '',
+    '../assets/projects/social-swagger.png',
     0,
     6,
     1
